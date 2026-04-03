@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap');
+
+:root {
+  --apex-red: #E63946;
+  --apex-orange: #FF6B35;
+  --apex-dark: #0A0A0A;
+  --apex-darker: #050505;
+  --apex-gray: #1A1A1A;
+  --apex-light: #F5F5F5;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--apex-red) var(--apex-dark);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--apex-darker);
+}
+
+.font-heading {
+  font-family: 'Oswald', sans-serif;
+}
+
+.gradient-red {
+  background: linear-gradient(135deg, var(--apex-red), var(--apex-orange));
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--apex-red), var(--apex-orange));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(5, 5, 5, 0.3) 0%,
+    rgba(5, 5, 5, 0.7) 50%,
+    rgba(5, 5, 5, 1) 100%
+  );
+}
+
+@layer utilities {
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28;
+  }
+}
